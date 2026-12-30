@@ -13,8 +13,8 @@ android {
         applicationId = "com.mili.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     // Signing: put your own keystore at app/mili-release.jks, or set these in local.properties
@@ -34,6 +34,10 @@ android {
                 storePassword = setting("mili.storePassword", "")
                 keyAlias = setting("mili.keyAlias", "mili")
                 keyPassword = setting("mili.keyPassword", "")
+                // Sign with every scheme: some OEM installers reject a v2-only APK.
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
             }
         }
     }
