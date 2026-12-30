@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mili</string>
+    <string name="accessibility_label">Mili screen control</string>
+    <string name="accessibility_description">Mili reads the screen you are on and taps, scrolls and types for you when you ask it to. It never sends, posts, pays or deletes anything without asking you first.</string>
+    <string name="notification_channel_name">Mili session</string>
+    <string name="notification_channel_desc">Shows when Mili is listening in the background.</string>
+    <string name="notification_title">Mili is listening</string>
+    <string name="notification_stop">Stop</string>
+</resources>
