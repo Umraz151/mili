@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -21,7 +23,7 @@ android {
     val keystore = file("mili-release.jks")
     val local = rootProject.file("local.properties")
         .takeIf { it.exists() }
-        ?.let { java.util.Properties().apply { it.inputStream().use { s -> load(s) } } }
+        ?.let { Properties().apply { it.inputStream().use { s -> load(s) } } }
     fun setting(key: String, fallback: String): String =
         System.getenv(key.uppercase().replace('.', '_')) ?: local?.getProperty(key) ?: fallback
 
